@@ -85,6 +85,10 @@ export const PROVIDER_MODELS = {
     { id: "gemini-3.5-flash-extra-low", name: "Gemini 3.5 Flash (Extra Low)" },
     { id: "gemini-3-flash-agent", name: "Gemini 3.5 Flash (High)" },
     { id: "gemini-3.5-flash-low", name: "Gemini 3.5 Flash (Medium)" },
+    // Alias for medium (low maps correctly via MITM patterns)
+    { id: "gemini-3.5-flash-medium", name: "Gemini 3.5 Flash (Medium)", upstreamModelId: "gemini-3.5-flash-low" },
+    // gemini-3.5-flash-high routes to itself (native - maps to gemini-3-flash-agent in MITM patterns)
+    { id: "gemini-3.5-flash-high", name: "Gemini 3.5 Flash (High)" },
     { id: "gemini-pro-agent", name: "Gemini 3.1 Pro (High)" },
     { id: "gemini-3.1-pro-low", name: "Gemini 3.1 Pro (Low)" },
     { id: "claude-sonnet-4-6", name: "Claude Sonnet 4.6 (Thinking)" },
